@@ -8,8 +8,8 @@ on:
 permissions:
   contents: read
 env:
-  PROOFABLE_COMMIT: ef99151127bed218b6a8a9052a90665c91f524da
-  PROOFABLE_SUITE: public/evidence/aaif/authority-at-dispatch/2026-11-23-suite
+  PROOFABLE_COMMIT: 2cd334725059f406efcd39bda66b74fec6fff8bb
+  PROOFABLE_SUITE: public/evidence/aaif/authority-at-dispatch/2026-11-23-suite-c2
   PROOFABLE_RECORDS: '8'
   PROOFABLE_SIGNER: '0xa41494e1e5f9e5eaf786961e6ef84cd1a3071eec'
 jobs:
